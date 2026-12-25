@@ -11,4 +11,4 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}:${{ github.ref }}:typecheck
       cancel-in-progress: true
-    uses: matt-riley/matt-riley-ci/.github/workflows/nvim-typecheck.yml@480e0209d39349b304772856be911b9479237c9f # v4.3.0
+    uses: matt-riley/matt-riley-ci/.github/workflows/nvim-typecheck.yml@71a41ffcb91ba023044b5b5aac35254cb02afd2c # v4.3.0
