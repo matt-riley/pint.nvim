@@ -11,7 +11,7 @@ jobs:
     concurrency:
       group: ${{ github.workflow }}:${{ github.ref }}:tests
       cancel-in-progress: true
-    uses: matt-riley/matt-riley-ci/.github/workflows/ci.yml@b5ba1a0ee1fb7da54986b56459115f478600bbfa # v4.3.0
+    uses: matt-riley/matt-riley-ci/.github/workflows/ci.yml@e3065c4b68f0ec5336a45a7bec96aa49a69b3081 # v4.3.0
     with:
       install: true
       test: true
